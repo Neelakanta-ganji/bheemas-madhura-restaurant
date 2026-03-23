@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bheema's Madhura Family Restaurant</title>
+    <meta name="description" content="Premium Family Restaurant in Narayanpet offering Indian, Chinese, Tandoori, Meals, and Biryani. A/C & Non-A/C seating available." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <span class="logo-red">Bheema's</span> Madhura
+        </div>
+        <nav class="nav-links" id="nav-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#menu">Menu</a>
+          <a href="#contact">Contact</a>
+          <a href="#contact" class="btn btn-primary mobile-only-btn">Order Now</a>
+        </nav>
+        <a href="#contact" class="btn btn-primary nav-btn">Order Now</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="white"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-subtitle">Welcomes You</p>
+        <h1 class="hero-title">BHEEMA'S <span class="highlight">MADHURA</span></h1>
+        <p class="hero-desc">Family Restaurant | Veg & Non-Veg | A/C & Non-A/C</p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary">Explore Menu</a>
+          <a href="tel:7382302350" class="btn btn-outline">Call 7382302350</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="section-container about-grid">
+        <div class="about-text">
+          <h2 class="section-title">A Taste of <span class="highlight">Perfection</span></h2>
+          <p>Experience the finest culinary delight at Bheema's Madhura Family Restaurant. Located on Yadgir Road, Narayanpet, we serve mouth-watering delicacies crafted with authentic spices and passion.</p>
+          <div class="features-grid">
+            <div class="feature-card">
+              <h3>Indian & Chinese</h3>
+              <p>Authentic flavors from across the continent.</p>
+            </div>
+            <div class="feature-card">
+              <h3>Tandoori & Biryani</h3>
+              <p>Signature dishes cooked to perfection.</p>
+            </div>
+            <div class="feature-card">
+              <h3>A/C & Non-A/C</h3>
+              <p>Comfortable dining for family and friends.</p>
+            </div>
+             <div class="feature-card">
+              <h3>Veg & Non-Veg</h3>
+              <p>Diverse offerings for every palate.</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-image-container">
+          <div class="about-image-placeholder"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section Placeholder -->
+    <section id="menu" class="menu">
+      <div class="section-container">
+        <h2 class="section-title text-center">Our <span class="highlight">Menu</span></h2>
+        <div class="menu-categories">
+          <!-- JS will populate -->
+        </div>
+        <div id="menu-grid" class="menu-grid">
+          <!-- JS will populate -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="section-container contact-grid">
+        <div class="contact-info">
+          <h2 class="section-title">Visit <span class="highlight">Us</span></h2>
+          <p class="contact-detail"><strong>Location:</strong> Yadgir Road, Narayanpet, Telangana 509210</p>
+          <p class="contact-detail"><strong>Phone:</strong> <a href="tel:7382302350">+91 73823 02350</a></p>
+        </div>
+        <div class="contact-map">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3826.960416999256!2d77.49884577514336!3d16.426860084305886!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc9a31550ff884f%3A0x314894119e76c41!2sBheema&#39;s%20Madhura%20Family%20Restaurant!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+            width="100%" 
+            height="400" 
+            style="border:0; border-radius: 12px;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="section-container text-center">
+        <h2>Bheema's <span class="highlight">Madhura</span></h2>
+        <p>Family Restaurant | Narayanpet</p>
+        <p class="copyright">&copy; 2026 Bheema's Madhura. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/917382302350" target="_blank" class="whatsapp-float">
+      <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="white" class="bi bi-whatsapp" viewBox="0 0 16 16">
+        <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
+      </svg>
+    </a>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
